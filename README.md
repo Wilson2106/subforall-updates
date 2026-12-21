@@ -6,6 +6,8 @@
 
 ## ดาวน์โหลด
 
+**ก่อนติดตั้ง 3.0.5** ไฟล์ EXE ยังไม่มีลายเซ็นผู้เผยแพร่ Windows (Authenticode) ดู [วิธีตรวจไฟล์และสถานะการตรวจสอบ](SECURITY.md) และ [ข้อมูลที่โปรแกรมใช้และส่งออก](PRIVACY.md) ก่อนตัดสินใจติดตั้ง
+
 | รุ่น | ดาวน์โหลด |
 | --- | --- |
 | **PC PUBLIC 3.0.5** | **[ดาวน์โหลดตัวติดตั้ง Windows (.exe)](https://github.com/Wilson2106/subforall-updates/releases/download/v3.0.5/SUBFORALL_SETUP_3.0.5.exe)** |
